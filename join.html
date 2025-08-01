@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join Us | APU Adventure Club</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <nav>
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-logo">
+        <img src="logo2.png" alt="APU Adventure Club Logo">
+        <span>APU Adventure Club</span>
+      </a>
+      <ul class="navbar-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="activities.html">Activities</a></li>
+        
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="join.html" class="join-btn active">Join Us</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- Hero Section -->
+  <section class="join-hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Join Our Adventure Community</h1>
+      <p class="hero-subtitle">Discover new horizons, make lifelong friends, and create unforgettable memories</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-number">500+</div>
+          <div class="stat-label">Active Members</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">100+</div>
+          <div class="stat-label">Adventures</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">4.9★</div>
+          <div class="stat-label">Member Rating</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    <!-- Membership Benefits Section -->
+    <section class="benefits-section">
+      <div class="section-header">
+        <h2 class="section-title">Why Join APU Adventure Club?</h2>
+        <p class="section-subtitle">Unlock exclusive benefits and join a community of adventure enthusiasts</p>
+      </div>
+      
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-ticket-alt"></i>
+          </div>
+          <div class="benefit-content">
+            <h3>Free Workshop Access</h3>
+            <p>Attend all our skill-building workshops at no extra cost. Learn rock climbing, navigation, camping skills, and more!</p>
+          </div>
+        </div>
+        
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-percentage"></i>
+          </div>
+          <div class="benefit-content">
+            <h3>Gear Rental Discounts</h3>
+            <p>Save up to 50% on equipment rentals including tents, climbing gear, hiking boots, and specialized equipment.</p>
+          </div>
+        </div>
+        
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-crown"></i>
+          </div>
+          <div class="benefit-content">
+            <h3>Exclusive Member Trips</h3>
+            <p>Access to special expeditions and premium destinations reserved only for club members.</p>
+          </div>
+        </div>
+        
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <div class="benefit-content">
+            <h3>Vibrant Community</h3>
+            <p>Connect with like-minded adventurers, build lasting friendships, and share incredible experiences.</p>
+          </div>
+        </div>
+        
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-medal"></i>
+          </div>
+          <div class="benefit-content">
+            <h3>Achievement System</h3>
+            <p>Earn badges, track your progress, and unlock rewards as you complete adventures and challenges.</p>
+          </div>
+        </div>
+        
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-calendar-check"></i>
+          </div>
+          <div class="benefit-content">
+            <h3>Priority Booking</h3>
+            <p>Get first access to popular trips and events. Never miss out on the adventures you want to join!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Membership Form Section -->
+    <section class="membership-form-section">
+      <div class="form-container">
+        <div class="form-header">
+          <h2>Ready to Start Your Adventure?</h2>
+          <p>Fill out the form below to become a member of our amazing community</p>
+        </div>
+        
+        <form class="membership-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">
+                <i class="fas fa-user"></i>
+                Full Name
+              </label>
+              <input type="text" id="fullName" name="fullName" required>
+            </div>
+            <div class="form-group">
+              <label for="studentId">
+                <i class="fas fa-id-card"></i>
+                Student ID
+              </label>
+              <input type="text" id="studentId" name="studentId" required>
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">
+                <i class="fas fa-envelope"></i>
+                Email Address
+              </label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">
+                <i class="fas fa-phone"></i>
+                Phone Number
+              </label>
+              <input type="tel" id="phone" name="phone" required>
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="year">
+                <i class="fas fa-graduation-cap"></i>
+                Academic Year
+              </label>
+              <select id="year" name="year" required>
+                <option value="">Select your year</option>
+                <option value="1st">1st Year</option>
+                <option value="2nd">2nd Year</option>
+                <option value="3rd">3rd Year</option>
+                <option value="4th">4th Year</option>
+                <option value="graduate">Graduate Student</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="course">
+                <i class="fas fa-book"></i>
+                Course of Study
+              </label>
+              <input type="text" id="course" name="course" placeholder="e.g., Computer Science" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label>
+              <i class="fas fa-mountain"></i>
+              Preferred Activities (Select all that interest you)
+            </label>
+            <div class="checkbox-group">
+              <label class="checkbox-item">
+                <input type="checkbox" name="activities" value="hiking">
+                <span class="checkmark"></span>
+                <i class="fas fa-hiking"></i>
+                Hiking & Trekking
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="activities" value="camping">
+                <span class="checkmark"></span>
+                <i class="fas fa-campground"></i>
+                Camping Adventures
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="activities" value="climbing">
+                <span class="checkmark"></span>
+                <i class="fas fa-mountain"></i>
+                Rock Climbing
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="activities" value="dancing">
+                <span class="checkmark"></span>
+                <i class="fas fa-music"></i>
+                Dance Workshops
+              </label>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="emergency">
+              <i class="fas fa-phone-alt"></i>
+              Emergency Contact (Name & Phone)
+            </label>
+            <input type="text" id="emergency" name="emergency" placeholder="e.g., John Doe - +60123456789" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="experience">
+              <i class="fas fa-star"></i>
+              Adventure Experience Level
+            </label>
+            <select id="experience" name="experience" required>
+              <option value="">Select your experience level</option>
+              <option value="beginner">Beginner - New to outdoor activities</option>
+              <option value="intermediate">Intermediate - Some experience</option>
+              <option value="advanced">Advanced - Experienced adventurer</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="motivation">
+              <i class="fas fa-heart"></i>
+              Why do you want to join? (Optional)
+            </label>
+            <textarea id="motivation" name="motivation" rows="4" placeholder="Tell us what motivates you to join our adventure community..."></textarea>
+          </div>
+          
+          <div class="form-group checkbox-group">
+            <label class="checkbox-item agreement">
+              <input type="checkbox" name="agreement" required>
+              <span class="checkmark"></span>
+              I agree to the club's terms and conditions and understand the risks involved in outdoor activities
+            </label>
+          </div>
+          
+          <button type="submit" class="submit-btn">
+            <i class="fas fa-rocket"></i>
+            Join the Adventure
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="join-cta">
+      <div class="cta-content">
+        <div class="cta-text">
+          <h2>Still Have Questions?</h2>
+          <p>Our team is here to help you start your adventure journey. Get in touch with us!</p>
+        </div>
+        <div class="cta-actions">
+          <a href="contact.html" class="cta-btn primary">
+            <i class="fas fa-comments"></i>
+            Contact Us
+          </a>
+          <a href="activities.html" class="cta-btn secondary">
+            <i class="fas fa-compass"></i>
+            View Activities
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

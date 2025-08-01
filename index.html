@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APU Adventure Club | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <nav>
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-logo">
+        <img src="logo2.png" alt="APU Adventure Club Logo">
+        <span>APU Adventure Club</span>
+      </a>
+      <ul class="navbar-menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="activities.html">Activities</a></li>
+        
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="join.html" class="join-btn">Join Us</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- Hero Section with Background Video -->
+  <section class="hero-section">
+    <!-- Background Video (uncomment and add your video file) -->
+    <!-- <video class="hero-video" autoplay muted loop>
+      <source src="adventure-video.mp4" type="video/mp4">
+      <source src="adventure-video.webm" type="video/webm">
+    </video> -->
+    
+    <!-- Overlay -->
+    <div class="hero-overlay"></div>
+    
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <h1 class="hero-title">Explore the Great Outdoors</h1>
+      <p class="hero-subtitle">Join APU Adventure Club for hiking, camping, rock climbing, and dance events. Meet fellow adventurers and create unforgettable memories in Malaysia's most beautiful locations.</p>
+      
+      <div class="hero-buttons">
+        <a href="join.html" class="hero-btn hero-btn-primary">Join Our Club</a>
+        <a href="activities.html" class="hero-btn hero-btn-secondary">Explore Activities</a>
+      </div>
+    </div>
+    
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <svg viewBox="0 0 24 24" fill="none">
+        <path d="M7 13l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M7 6l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </section>
+  
+  <!-- Main Content -->
+  <div class="container">
+    <!-- Features Section -->
+    <section class="features-section">
+      <div class="section-header">
+        <h2 class="section-title">Why Join APU Adventure Club?</h2>
+        <p class="section-subtitle">Discover the benefits of being part of our adventurous community</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-mountain"></i>
+          </div>
+          <h3>Expert-Led Adventures</h3>
+          <p>Join experienced guides on safe and exciting outdoor adventures across Malaysia's most beautiful locations.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3>Community & Friends</h3>
+          <p>Meet like-minded adventurers, build lasting friendships, and create unforgettable memories together.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-calendar-alt"></i>
+          </div>
+          <h3>Regular Activities</h3>
+          <p>From hiking and camping to rock climbing and dance events - there's always something exciting happening.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Events Section -->
+    <section class="events-section">
+      <div class="section-header">
+        <h2 class="section-title">Upcoming Adventures</h2>
+        <p class="section-subtitle">Don't miss out on these exciting upcoming events</p>
+      </div>
+      <div class="events-grid">
+        <div class="event-card featured">
+          <div class="event-badge">Featured</div>
+          <div class="event-date">
+            <span class="day">15</span>
+            <span class="month">Jun</span>
+          </div>
+          <div class="event-content">
+            <h3>Weekend Hike to Bukit Tabur</h3>
+            <p class="event-description">Experience breathtaking views and challenging trails at one of Malaysia's most iconic hiking destinations.</p>
+            <div class="event-meta">
+              <span class="event-difficulty"><i class="fas fa-signal"></i> Intermediate</span>
+              <span class="event-slots"><i class="fas fa-users"></i> Limited slots!</span>
+            </div>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-date">
+            <span class="day">22</span>
+            <span class="month">Jun</span>
+          </div>
+          <div class="event-content">
+            <h3>Beginner's Rock Climbing Workshop</h3>
+            <p class="event-description">Learn the basics of rock climbing with professional instructors in a safe environment.</p>
+            <div class="event-meta">
+              <span class="event-difficulty"><i class="fas fa-signal"></i> Beginner</span>
+              <span class="event-duration"><i class="fas fa-clock"></i> 4 hours</span>
+            </div>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-date">
+            <span class="day">5-7</span>
+            <span class="month">Jul</span>
+          </div>
+          <div class="event-content">
+            <h3>Sunset Camping at Perdik Falls</h3>
+            <p class="event-description">A magical weekend camping experience with stunning waterfalls and sunset views.</p>
+            <div class="event-meta">
+              <span class="event-difficulty"><i class="fas fa-signal"></i> All levels</span>
+              <span class="event-duration"><i class="fas fa-calendar"></i> 3 days</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section style="margin:3em 0; padding:2em; background:#f8f9fa; border-radius:8px;">
+      <h2>🎒 Resources & Guides</h2>
+      <p>Everything you need to know for safe and enjoyable adventures!</p>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:1.5em; margin-top:1.5em;">
+        <div>
+          <h3>Safety Guidelines</h3>
+          <ul>
+            <li>First aid basics</li>
+            <li>Emergency contacts</li>
+            <li>Weather safety tips</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Packing Lists</h3>
+          <ul>
+            <li>Day hike essentials</li>
+            <li>Camping gear checklist</li>
+            <li>What to bring for dance events</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Local Trail Maps</h3>
+          <ul>
+            <li>Beginner-friendly trails</li>
+            <li>Advanced hiking routes</li>
+            <li>Where to buy affordable tents</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rules & Code of Conduct Section -->
+    <section style="margin:3em 0; padding:2em; background:#e8f5e8; border-radius:8px;">
+      <h2>📋 Rules & Code of Conduct</h2>
+      <p>Set expectations for all members. Critical for liability and inclusivity.</p>
+      <div style="margin-top:1.5em;">
+        <h3>Our Core Principles:</h3>
+        <ul style="font-size:1.1em; line-height:1.6;">
+          <li><b>Leave No Trace:</b> Environmental policy - respect nature and leave it better than you found it</li>
+          <li><b>Safety Protocols:</b> Always use the buddy system and follow group leader instructions</li>
+          <li><b>Anti-harassment Policy:</b> We maintain a welcoming, inclusive environment for all members</li>
+          <li><b>Respect & Teamwork:</b> Support fellow adventurers and embrace diversity</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Leaderboard Section -->
+    <section style="margin:3em 0; padding:2em; background:#fff3cd; border-radius:8px;">
+      <h2>🏆 Adventure Club Leaderboard</h2>
+      <p>Track your progress, compete with friends, and earn rewards!</p>
+      <div style="overflow-x:auto; margin-top:1.5em;">
+        <table style="width:100%;border-collapse:collapse;margin:1em 0; min-width:500px;">
+          <thead style="background:#1a3a2b;color:#fff;">
+            <tr>
+              <th style="padding:0.8em; text-align:left;">Rank</th>
+              <th style="padding:0.8em; text-align:left;">Member</th>
+              <th style="padding:0.8em; text-align:center;">Hikes</th>
+              <th style="padding:0.8em; text-align:center;">Points</th>
+              <th style="padding:0.8em; text-align:left;">Badge</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #ddd;">
+              <td style="padding:0.6em; font-weight:bold;">1</td>
+              <td style="padding:0.6em;">Ali Rahman</td>
+              <td style="padding:0.6em; text-align:center;">12</td>
+              <td style="padding:0.6em; text-align:center;">1,200</td>
+              <td style="padding:0.6em;">🏔️ Mountain Master</td>
+            </tr>
+            <tr style="border-bottom:1px solid #ddd;">
+              <td style="padding:0.6em; font-weight:bold;">2</td>
+              <td style="padding:0.6em;">Emma Chen</td>
+              <td style="padding:0.6em; text-align:center;">9</td>
+              <td style="padding:0.6em; text-align:center;">900</td>
+              <td style="padding:0.6em;">⛰️ Trailblazer</td>
+            </tr>
+            <tr style="border-bottom:1px solid #ddd;">
+              <td style="padding:0.6em; font-weight:bold;">3</td>
+              <td style="padding:0.6em;">Jayden Lim</td>
+              <td style="padding:0.6em; text-align:center;">7</td>
+              <td style="padding:0.6em; text-align:center;">700</td>
+              <td style="padding:0.6em;">🌟 Rising Star</td>
+            </tr>
+            <tr style="border-bottom:1px solid #ddd;">
+              <td style="padding:0.6em; font-weight:bold;">4</td>
+              <td style="padding:0.6em;">Priya Kaur</td>
+              <td style="padding:0.6em; text-align:center;">6</td>
+              <td style="padding:0.6em; text-align:center;">600</td>
+              <td style="padding:0.6em;">🥾 Boots On Ground</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Badges & Rewards Section -->
+    <section class="badges-section">
+      <div class="section-header">
+        <h2 class="section-title">Badges & Rewards</h2>
+        <p class="section-subtitle">Earn recognition and unlock exclusive rewards as you adventure with us</p>
+      </div>
+      
+      <div class="badges-grid">
+        <!-- Milestone Rewards -->
+        <div class="rewards-card">
+          <div class="card-header">
+            <div class="card-icon">
+              <i class="fas fa-trophy"></i>
+            </div>
+            <h3>Milestone Rewards</h3>
+          </div>
+          <div class="rewards-list">
+            <div class="reward-item">
+              <div class="reward-requirement">10+ Hikes</div>
+              <div class="reward-badge milestone">Custom club water bottle</div>
+            </div>
+            <div class="reward-item">
+              <div class="reward-requirement">25+ Points</div>
+              <div class="reward-badge milestone">Free gear rental for 1 trip</div>
+            </div>
+            <div class="reward-item">
+              <div class="reward-requirement">Top 3 Quarterly</div>
+              <div class="reward-badge milestone">Featured on website + VIP event access</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Achievement Badges -->
+        <div class="achievements-card">
+          <div class="card-header">
+            <div class="card-icon">
+              <i class="fas fa-medal"></i>
+            </div>
+            <h3>Achievement Badges</h3>
+          </div>
+          <div class="achievements-list">
+            <div class="achievement-item">
+              <div class="achievement-badge survival">
+                <i class="fas fa-shield-alt"></i>
+                <span class="badge-name">Survival Pro</span>
+              </div>
+              <div class="achievement-desc">Attended 3+ camping trips</div>
+            </div>
+            <div class="achievement-item">
+              <div class="achievement-badge dance">
+                <i class="fas fa-music"></i>
+                <span class="badge-name">Dance Dynamo</span>
+              </div>
+              <div class="achievement-desc">Joined 5+ dance workshops</div>
+            </div>
+            <div class="achievement-item">
+              <div class="achievement-badge mountain">
+                <i class="fas fa-mountain"></i>
+                <span class="badge-name">Mountain Master</span>
+              </div>
+              <div class="achievement-desc">Completed 10+ challenging hikes</div>
+            </div>
+            <div class="achievement-item">
+              <div class="achievement-badge trail">
+                <i class="fas fa-route"></i>
+                <span class="badge-name">Trailblazer</span>
+              </div>
+              <div class="achievement-desc">Discovered 5+ new trails</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Points System -->
+      <div class="points-system">
+        <div class="points-header">
+          <h3>How to Earn Points</h3>
+          <p>Every adventure counts towards your club ranking!</p>
+        </div>
+        <div class="points-grid">
+          <div class="point-item">
+            <div class="point-value">+100</div>
+            <div class="point-action">
+              <i class="fas fa-hiking"></i>
+              <span>Complete a hike</span>
+            </div>
+          </div>
+          <div class="point-item">
+            <div class="point-value">+50</div>
+            <div class="point-action">
+              <i class="fas fa-chalkboard-teacher"></i>
+              <span>Attend a workshop</span>
+            </div>
+          </div>
+          <div class="point-item">
+            <div class="point-value">+30</div>
+            <div class="point-action">
+              <i class="fas fa-user-friends"></i>
+              <span>Refer a friend who joins</span>
+            </div>
+          </div>
+          <div class="point-item">
+            <div class="point-value">+20</div>
+            <div class="point-action">
+              <i class="fas fa-share-alt"></i>
+              <span>Post a trip recap on social media</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Merchandise Store Section -->
+    <section class="merchandise-section">
+      <div class="section-header">
+        <h2 class="section-title">Merchandise Store</h2>
+        <p class="section-subtitle">Show your club pride with our exclusive merchandise!</p>
+      </div>
+      
+      <div class="merchandise-grid">
+        <div class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=80" alt="Club T-shirt">
+            <div class="product-overlay">
+              <div class="product-badge">Popular</div>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Club T-shirt</h3>
+            <p class="product-description">Premium quality cotton t-shirt with club logo</p>
+            <div class="product-price">
+              <span class="currency">NPR</span>
+              <span class="amount">700</span>
+            </div>
+            <button class="product-btn">
+              <i class="fas fa-shopping-cart"></i>
+              Order Now
+            </button>
+          </div>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=400&q=80" alt="Custom water bottle">
+            <div class="product-overlay">
+              <div class="product-badge eco">Eco-Friendly</div>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Custom Water Bottle</h3>
+            <p class="product-description">Insulated steel bottle perfect for adventures</p>
+            <div class="product-price">
+              <span class="currency">NPR</span>
+              <span class="amount">450</span>
+            </div>
+            <button class="product-btn">
+              <i class="fas fa-shopping-cart"></i>
+              Order Now
+            </button>
+          </div>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=400&q=80" alt="Adventure Backpack">
+            <div class="product-overlay">
+              <div class="product-badge new">New</div>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Adventure Backpack</h3>
+            <p class="product-description">Durable hiking backpack with club branding</p>
+            <div class="product-price">
+              <span class="currency">NPR</span>
+              <span class="amount">2,500</span>
+            </div>
+            <button class="product-btn">
+              <i class="fas fa-shopping-cart"></i>
+              Order Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events Calendar Section -->
+    <section class="calendar-section">
+      <div class="section-header">
+        <h2 class="section-title">Events Calendar</h2>
+        <p class="section-subtitle">Stay updated with our upcoming adventures and activities</p>
+      </div>
+      
+      <div class="calendar-grid">
+        <div class="month-card">
+          <div class="month-header">
+            <div class="month-icon">
+              <i class="fas fa-calendar-alt"></i>
+            </div>
+            <h3>August 2025</h3>
+          </div>
+          <div class="events-list">
+            <div class="calendar-event">
+              <div class="event-date-badge">
+                <span class="date-number">15</span>
+                <span class="date-suffix">th</span>
+              </div>
+              <div class="event-details">
+                <h4>Jamacho Gumba Hike</h4>
+                <div class="event-info">
+                  <span class="event-time"><i class="fas fa-clock"></i> 6:00 AM</span>
+                  <span class="event-note"><i class="fas fa-tint"></i> Bring 2L water</span>
+                </div>
+              </div>
+            </div>
+            <div class="calendar-event">
+              <div class="event-date-badge">
+                <span class="date-number">22</span>
+                <span class="date-suffix">nd</span>
+              </div>
+              <div class="event-details">
+                <h4>Rock Climbing @ Camp5</h4>
+                <div class="event-info">
+                  <span class="event-fee"><i class="fas fa-money-bill-wave"></i> Rs.100 entry fee</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="month-card">
+          <div class="month-header">
+            <div class="month-icon">
+              <i class="fas fa-calendar-alt"></i>
+            </div>
+            <h3>September 2025</h3>
+          </div>
+          <div class="events-list">
+            <div class="calendar-event featured">
+              <div class="event-date-badge multi-day">
+                <span class="date-number">5-7</span>
+                <span class="date-suffix">th</span>
+              </div>
+              <div class="event-details">
+                <h4>Camping Trip</h4>
+                <div class="event-info">
+                  <span class="event-deadline"><i class="fas fa-exclamation-triangle"></i> Registration closes June 30</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="calendar-widget">
+        <div class="widget-header">
+          <h3>Full Calendar View</h3>
+          <p>Click to view all events and add to your calendar</p>
+        </div>
+        <div class="calendar-placeholder">
+          <div class="calendar-icon-large">
+            <i class="fas fa-calendar-week"></i>
+          </div>
+          <p>Interactive Calendar</p>
+          <button class="calendar-btn">
+            <i class="fas fa-external-link-alt"></i>
+            View Full Calendar
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="gallery-section">
+      <div class="section-header">
+        <h2 class="section-title">Photo Gallery</h2>
+        <p class="section-subtitle">Relive our amazing adventures and unforgettable memories</p>
+      </div>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item featured">
+          <div class="gallery-image">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Hiking Adventure">
+            <div class="gallery-overlay">
+              <div class="gallery-content">
+                <h3>Hiking Adventure</h3>
+                <p>Conquering peaks together</p>
+                <div class="gallery-stats">
+                  <span><i class="fas fa-heart"></i> 24</span>
+                  <span><i class="fas fa-comment"></i> 8</span>
+                </div>
+              </div>
+              <div class="gallery-actions">
+                <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                <button class="gallery-btn"><i class="fas fa-share"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item">
+          <div class="gallery-image">
+            <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="Camping Experience">
+            <div class="gallery-overlay">
+              <div class="gallery-content">
+                <h3>Camping Experience</h3>
+                <p>Under the starlit sky</p>
+                <div class="gallery-stats">
+                  <span><i class="fas fa-heart"></i> 18</span>
+                  <span><i class="fas fa-comment"></i> 5</span>
+                </div>
+              </div>
+              <div class="gallery-actions">
+                <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                <button class="gallery-btn"><i class="fas fa-share"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item">
+          <div class="gallery-image">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=400&q=80" alt="Dance Workshop">
+            <div class="gallery-overlay">
+              <div class="gallery-content">
+                <h3>Dance Workshop</h3>
+                <p>Moving to the rhythm</p>
+                <div class="gallery-stats">
+                  <span><i class="fas fa-heart"></i> 32</span>
+                  <span><i class="fas fa-comment"></i> 12</span>
+                </div>
+              </div>
+              <div class="gallery-actions">
+                <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                <button class="gallery-btn"><i class="fas fa-share"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item">
+          <div class="gallery-image">
+            <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Rock Climbing">
+            <div class="gallery-overlay">
+              <div class="gallery-content">
+                <h3>Rock Climbing</h3>
+                <p>Reaching new heights</p>
+                <div class="gallery-stats">
+                  <span><i class="fas fa-heart"></i> 27</span>
+                  <span><i class="fas fa-comment"></i> 9</span>
+                </div>
+              </div>
+              <div class="gallery-actions">
+                <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                <button class="gallery-btn"><i class="fas fa-share"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item">
+          <div class="gallery-image">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=400&q=80" alt="Team Building">
+            <div class="gallery-overlay">
+              <div class="gallery-content">
+                <h3>Team Building</h3>
+                <p>Stronger together</p>
+                <div class="gallery-stats">
+                  <span><i class="fas fa-heart"></i> 21</span>
+                  <span><i class="fas fa-comment"></i> 6</span>
+                </div>
+              </div>
+              <div class="gallery-actions">
+                <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                <button class="gallery-btn"><i class="fas fa-share"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="gallery-item">
+          <div class="gallery-image">
+            <img src="https://images.unsplash.com/photo-1504851149312-7a075b496cc7?auto=format&fit=crop&w=400&q=80" alt="Sunrise Hike">
+            <div class="gallery-overlay">
+              <div class="gallery-content">
+                <h3>Sunrise Hike</h3>
+                <p>Golden hour magic</p>
+                <div class="gallery-stats">
+                  <span><i class="fas fa-heart"></i> 35</span>
+                  <span><i class="fas fa-comment"></i> 14</span>
+                </div>
+              </div>
+              <div class="gallery-actions">
+                <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                <button class="gallery-btn"><i class="fas fa-share"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="gallery-footer">
+        <button class="view-more-btn">
+          <i class="fas fa-images"></i>
+          View More Photos
+        </button>
+      </div>
+    </section>
+    </section>
+
+    <div style="margin:3em 0; text-align:center;">
+      <a class="button" href="join.html">Join Our Club</a>
+      <a class="button" href="contact.html">Contact Us</a>
+      <a class="button" href="blog.html">Read Our Blog</a>
+      <a class="button" href="testimonials.html">Member Stories</a>
+    </div>
+  </div>
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-col about">
+        <div class="footer-logo">APU Adventure Club</div>
+        <div class="footer-desc">Inspiring adventure, community, and growth at APU.<br>
+        <span style="font-size:0.92em; color:#b8c6b2;">Outdoor fun, new friends, and unforgettable experiences.</span>
+        </div>
+      </div>
+      <div class="footer-col quick-links">
+        <div class="footer-title" style="color:#e7f5e6;">Quick Links</div>
+        <ul>
+  <li><a href="index.html"><span class="footer-link-icon"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffd580" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l9-8 9 8"/><path d="M9 21V9h6v12"/></svg> </span>Home</a></li>
+  <li><a href="about.html"><span class="footer-link-icon"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffd580" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M17 11v2a4 4 0 01-4 4H7a4 4 0 01-4-4v-2"/><circle cx="17" cy="7" r="4"/></svg> </span>About Us</a></li>
+  <li><a href="activities.html"><span class="footer-link-icon"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffd580" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> </span>Activities</a></li>
+  <li><a href="events.html"><span class="footer-link-icon"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffd580" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> </span>Events</a></li>
+  <li><a href="gallery.html"><span class="footer-link-icon"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffd580" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg> </span>Gallery</a></li>
+  <li><a href="store.html"><span class="footer-link-icon"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffd580" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg> </span>Store</a></li>
+  <li><a href="contact.html"><span class="footer-link-icon"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffd580" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg> </span>Contact</a></li>
+</ul>
+      </div>
+      <div class="footer-col contact">
+        <div class="footer-title" style="color:#e7f5e6;">Contact</div>
+        <ul class="footer-contact-list">
+  <li><span class="footer-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffd580" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></span> <a href="mailto:adventure@apu.edu.my">adventure@apu.edu.my</a></li>
+  <li><span class="footer-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffd580" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></span> <a href="https://instagram.com/APUAdventure" target="_blank">@APUAdventure</a></li>
+</ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2025 APU Adventure Club. All rights reserved. <span style="font-size:0.9em;">Website by Club Members</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
